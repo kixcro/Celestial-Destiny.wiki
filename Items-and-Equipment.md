@@ -1,0 +1,1 @@
+Items and Equipment: Highlight the items, weapons, and equipment available in the game. Create pages that provide descriptions, stats, and any special abilities or effects. Include images or icons to represent each item.
