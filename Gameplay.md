@@ -1,0 +1,1 @@
+Gameplay: This section should focus on the mechanics and gameplay elements of your game. Include pages that explain the core gameplay mechanics, controls, and user interface. You can also provide tutorials or guides on how to play the game effectively.
