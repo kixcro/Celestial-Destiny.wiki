@@ -1,0 +1,1 @@
+Characters: Dedicate a section to the game's characters. Create individual pages for each major character, providing detailed profiles, backstories, and relationships. Include images and concept art to bring the characters to life.
