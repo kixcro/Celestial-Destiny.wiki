@@ -1,0 +1,1 @@
+Home: Start with a home page that provides an overview of the game, including its title, genre, and a brief description. Include links to important sections and pages within the wiki.
