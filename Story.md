@@ -1,0 +1,1 @@
+Story: Create a section dedicated to the game's story and lore. Include pages that detail the game's setting, main plot points, and key characters. You can also include pages for side quests or additional storylines.
