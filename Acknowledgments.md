@@ -1,0 +1,1 @@
+Acknowledgments: Show appreciation to contributors, supporters, and any external resources or assets used in the game's development. Include a page to credit individuals, organizations, or libraries that have contributed to the project.
