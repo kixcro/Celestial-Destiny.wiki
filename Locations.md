@@ -1,0 +1,1 @@
+Locations: Showcase the various locations and environments in the game. Create pages for each significant location, describing their purpose, visual design, and any relevant gameplay features or quests associated with them. Include screenshots or concept art to give readers a visual representation.
